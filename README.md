@@ -19,7 +19,7 @@
 <hr/>
 
 
-<h2>🚀 Sobre mí</h2>
+<h2> Sobre mí</h2>
 <ul>
   <li>💼 Actualmente trabajo en: <strong>Lior</strong> (empresa de joyería) en el área de desarrollo</li>
   <li>🌱 Estoy aprendiendo: <strong>NET, SQL y Análisis de Datos con Power BI</strong></li>
