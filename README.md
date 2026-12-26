@@ -9,10 +9,10 @@
 
 <!-- REDES SOCIALES (Badges) -->
 <div align="center">
-  <a href="[https://linkedin.com/in/[TU-USUARIO]" target="_blank](https://www.linkedin.com/in/luis-fernando-garc%C3%ADa-rom%C3%A1n-148a40336/)">
+  <a href="https://www.linkedin.com/in/luis-fernando-garc%C3%ADa-rom%C3%A1n-148a40336/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:[garciaromanluis71@gmail.com]">
+  <a href="mailto:garciaromanluis71@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://tu-portafolio.com" target="_blank">
