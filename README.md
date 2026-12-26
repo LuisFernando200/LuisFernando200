@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I´m Luis García 👋</h1>
+  <h1>Hola, Soy Luis García 👋</h1>
   <h3>Software Developer</h3>
   <p>Bienvenido a mi perfil de GitHub. Aquí comparto mis proyectos y aprendizajes.</p>
 </div>
