@@ -1,7 +1,7 @@
 <!-- ENCABEZADO -->
 <div align="center">
   <h1>¡Hola! Soy Luis García 👋</h1>
-  <h3>[Tu rol o profesión, ej: Desarrollador Web | Estudiante de Ingeniería]</h3>
+  <h3>Software Developer</h3>
   <p>Bienvenido a mi perfil de GitHub. Aquí comparto mis proyectos y aprendizajes.</p>
 </div>
 
@@ -12,7 +12,7 @@
   <a href="[https://linkedin.com/in/[TU-USUARIO]" target="_blank](https://www.linkedin.com/in/luis-fernando-garc%C3%ADa-rom%C3%A1n-148a40336/)">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:[tu-correo@ejemplo.com]">
+  <a href="mailto:[garciaromanluis71@gmail.com]">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://tu-portafolio.com" target="_blank">
