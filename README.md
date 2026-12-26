@@ -1,4 +1,3 @@
-<!-- ENCABEZADO -->
 <div align="center">
   <h1>Hi, I´m Luis García 👋</h1>
   <h3>Software Developer</h3>
@@ -7,7 +6,7 @@
 
 <br/>
 
-<!-- REDES SOCIALES (Badges) -->
+
 <div align="center">
   <a href="https://www.linkedin.com/in/luis-fernando-garc%C3%ADa-rom%C3%A1n-148a40336/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -19,7 +18,7 @@
 
 <hr/>
 
-<!-- SOBRE MÍ -->
+
 <h2>🚀 Sobre mí</h2>
 <ul>
   <li>💼 Actualmente trabajo en: <strong>Lior</strong> (empresa de joyería) en el área de desarrollo</li>
@@ -78,16 +77,9 @@
   <div align="left">
 
 
-<!-- ESTADÍSTICAS DE GITHUB -->
 <h2>📊 Mis Estadísticas</h2>
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=[TU-USUARIO-GITHUB]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[TU-USUARIO-GITHUB]&layout=compact&langs_count=7&theme=tokyonight"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LuisFernando200&theme=tokyonight" alt="Lenguajes más usados" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LuisFernando200&theme=tokyonight" alt="Estadísticas generales" />
 </div>
-
 <br/>
-
-<!-- PIE DE PÁGINA -->
-<div align="center">
-  <sub>Hecho con 💙 por [Tu Nombre]</sub>
-</div>
