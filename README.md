@@ -1,6 +1,6 @@
 <!-- ENCABEZADO -->
 <div align="center">
-  <h1>¡Hola! Soy Luis García 👋</h1>
+  <h1>Hi, I´m Luis García 👋</h1>
   <h3>Software Developer</h3>
   <p>Bienvenido a mi perfil de GitHub. Aquí comparto mis proyectos y aprendizajes.</p>
 </div>
@@ -12,11 +12,8 @@
   <a href="https://www.linkedin.com/in/luis-fernando-garc%C3%ADa-rom%C3%A1n-148a40336/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:garciaromanluis71@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=garciaromanluis71@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://tu-portafolio.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portafolio" />
   </a>
 </div>
 
@@ -25,10 +22,8 @@
 <!-- SOBRE MÍ -->
 <h2>🚀 Sobre mí</h2>
 <ul>
-  <li>🔭 Actualmente estoy trabajando en: <strong>[Nombre de tu proyecto]</strong></li>
-  <li>🌱 Estoy aprendiendo: <strong>[Tecnología o lenguaje]</strong></li>
-  <li>💬 Pregúntame sobre: <strong>[Tus temas fuertes]</strong></li>
-  <li>⚡ Dato curioso: <strong>[Algo divertido sobre ti]</strong></li>
+  <li>💼 Actualmente trabajo en: <strong>Lior</strong> (empresa de joyería) en el área de desarrollo</li>
+  <li>🌱 Estoy aprendiendo: <strong>NET, SQL y Análisis de Datos con Power BI</strong></li>
 </ul>
 
 <!-- TECNOLOGÍAS / HERRAMIENTAS -->
@@ -43,9 +38,45 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
-</div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#" />
+  <img width="12" />
+    <!-- React -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
+  <img width="12" />
+  
+  <!-- FastAPI -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="FastAPI" />
+  <img width="12" />
+  
+  <!-- TensorFlow -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="TensorFlow" />
+  <img width="12" />
+    <!-- Pandas -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="Pandas" />
+  <img width="12" />
+    <!-- Django -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="Django" />
+  <img width="12" />
+  <!-- MySQL -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
+  <img width="12" />
+  
+  <!-- PostgreSQL -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
+  <img width="12" />
+  
+  <!-- Visual Studio Code -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
+  <img width="12" />
+    <!-- Git -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
+  <img width="12" />
+    <!-- GitHub -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
+  <img width="12" />
 
-<br/>
+  <div align="left">
+
 
 <!-- ESTADÍSTICAS DE GITHUB -->
 <h2>📊 Mis Estadísticas</h2>
